@@ -20,6 +20,6 @@ _UWAGA!_ Slajdy są aktualizowane po wykładzie i kończą się na slajdzie, na 
 
 <badge icon="pi pi-file-pdf" color="red" href="/files/OPSS1/OPSS1.pdf">OPSS1 Prezentacja</badge>
 
-Wersję z działającymi przykładami można obejrzeć <a href="/files/OPSS1/dist" target="_blank">TUTAJ</a>. Prezentacja otworzy się w nowym oknie przeglądarki.
+Wersję z działającymi przykładami można obejrzeć <a href="/files/OPSS1/dist/index.html" target="_blank">TUTAJ</a>. Prezentacja otworzy się w nowym oknie przeglądarki.
 
 Ostatnia aktualizacja: 01.12.2026r., godz. 20:30 [finalna wersja prezentacji]
