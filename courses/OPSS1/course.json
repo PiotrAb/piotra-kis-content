@@ -8,6 +8,7 @@
   "tabs": [
     { "slug": "index", "label": "Ogólne informacje" },
     { "slug": "wyklad", "label": "Wykład" },
+    { "slug": "laboratoria", "label": "Laboratorium" },
     { "slug": "html", "label": "Kurs HTML" },
     { "slug": "css", "label": "Kurs CSS" }
   ]

@@ -16,6 +16,7 @@ Uwaga! Dostęp tylko dla Studentów przypisanych do odpowiednich grup zajęciowy
 <div class="badges">
 <badge icon="pi pi-github" color="cornflowerblue" href="https://github.com/IS-UMK/NOFRAPP-26z-PiotrA">NOFRAPP LAB [26z]</badge>
 <badge icon="pi pi-github" color="cornflowerblue" href="https://github.com/IS-UMK/PUM-26z-PiotrA">PUM LAB [26z]</badge>
+<badge icon="pi pi-github" color="cornflowerblue" href="https://github.com/IS-UMK/OPSS1_26z_PiotrA">OPSS1 LAB [26z]</badge>
 </div>
 
 ### Materiały do zajęć

@@ -9,5 +9,6 @@ Wykład przeznaczony jest dla Studentów I roku Informatyki Stosowanej.
 Pierwsze laboratoria z przedmiotu Opracowywanie Serwisów Sieciowych cz. 1 odbędą się 30 października. Proszę śledzić kalendarz laboratoriów i ćwiczeń na [stronie Wydziału](https://www.fizyka.umk.pl/student/terminarz/plany-zajec/).
 
 ## Repozytoria z kodem
- TBA
+
+Repozytorium z kodami z zajęć: <badge icon="pi pi-github" color="cornflowerblue" href="https://github.com/IS-UMK/OPSS1_26z_PiotrA">OPSS1 LAB [26z]</badge>
 
