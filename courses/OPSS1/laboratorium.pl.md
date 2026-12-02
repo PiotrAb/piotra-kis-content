@@ -8,8 +8,9 @@ Repozytorium z kodami z zajęć: <badge icon="pi pi-github" color="cornflowerblu
 
 ### Zadania z zajęć:
 
-- <a href="https://piotra-kis.cloud.ablewski.pl/files/OPSS1/zadania_zajecia/1LAB.pdf" target="_blank">Layout Flex</a>
-- <a href="https://piotra-kis.cloud.ablewski.pl/files/OPSS1/zadania_zajecia/2LAB.pdf" target="_blank">Layout Grid</a>
+- [25.11] <a href="https://piotra-kis.cloud.ablewski.pl/files/OPSS1/zadania_zajecia/1LAB.pdf" target="_blank">Layout Flex</a>
+- [25.11] <a href="https://piotra-kis.cloud.ablewski.pl/files/OPSS1/zadania_zajecia/2LAB.pdf" target="_blank">Layout Grid</a>
+- [02.12] <a href="https://piotra-kis.cloud.ablewski.pl/files/OPSS1/zadania_zajecia/3LAB.pdf" target="_blank">Mobilny navbar</a>
 
 ### Zadania domowe:
 
